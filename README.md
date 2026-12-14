@@ -4,7 +4,7 @@
 
 Автор: Куц Мария.
 
-Интерактивный прототип: [[`docs/market_insight_ai.html`](docs/market_insight_ai.html)](https://kutsmariaa.github.io/NLP_project/market_insight_ai.html?utm_source=chatgpt.com). Файл можно открыть локально в браузере без запуска сервера.
+Интерактивный прототип: [`docs/market_insight_ai.html`](docs/market_insight_ai.html). Файл можно открыть локально в браузере без запуска сервера.
 
 ## Содержание
 
