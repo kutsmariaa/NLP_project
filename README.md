@@ -313,8 +313,6 @@ NLP_project/
 ├── data/
 │   ├── reviews_with_brands.csv
 │   └── audit_labels_final.csv
-├── scripts/
-│   └── rebuild_data.py
 └── docs/
     └── index.html
 ```
